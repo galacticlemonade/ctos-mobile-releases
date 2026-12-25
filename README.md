@@ -1,7 +1,6 @@
 # ctOS Mobile (unofficial port): downloads
 
-Finished builds of an unofficial, fan-made port of the ctOS Mobile companion app for Watch_Dogs on PC. This page only holds
-the builds, not the source code.
+Finished builds of an unofficial, fan-made port of the ctOS Mobile companion app for Watch_Dogs on PC. This repo only holds the builds, no code or files.
 
 It is not made, endorsed or supported by Ubisoft. **Nothing from the original app is included**: on its first start the app
 asks for your own copy of the original ctOS Mobile APK and takes its pictures, sounds and maps from there.
