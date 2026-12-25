@@ -16,3 +16,22 @@ After that the app updates itself. Options has a switch for that, and a button t
 app refuses any that are not.
 
 `latest.json` and `latest.json.sig` in each release are for the app; you don't need them.
+
+## Trademarks and legal
+
+"Watch_Dogs", "Ubisoft", "Uplay" and the Ubisoft logo are trademarks of Ubisoft Entertainment in the US and/or other
+countries; ctOS and the other names from the game belong to Ubisoft too. "PlayStation" is a trademark of Sony Interactive
+Entertainment. "Xbox" is a trademark of Microsoft. All other names belong to their owners. They are only used here to say
+what this project works with.
+
+This is a free, fan-made preservation effort. It is not an official product and is not connected to or endorsed by Ubisoft,
+Sony or Microsoft.
+
+* **No game files.** The app was written from scratch after studying how the original works. Nothing from the original app or
+  the game is included: no code, pictures, sounds, maps or texts. The app
+  reads those from your own copy of the original APK, which stays on your device. Please don't ask for the APK or share it here.
+* **No warranty.** The app is provided as it is, and you use it at your own risk.
+* **Servers.** Online play goes through servers run by other people, not by Ubisoft. Their own terms and privacy policy apply.
+* **Parts made by others** (Godot, .NET, the Vorbis codebooks) keep their own licences, listed in the `THIRD-PARTY.txt` that comes with
+  the download.
+* **Rights holders:** if something here is a problem, please open an issue and it will be looked at.
